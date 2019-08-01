@@ -2,4 +2,4 @@
 
 Welcome to the ng-matero wiki!
 
-![截图](https://b2-q.mafengwo.net/s14/M00/C4/AB/wKgE2l0lQeqAFp7lAAG10tDPt0o012.jpg)
+![截图](https://b3-q.mafengwo.net/s14/M00/25/07/wKgE2l1CTMqAZaNCAAG8iyajrpA237.jpg)
